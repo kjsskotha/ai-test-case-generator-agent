@@ -4,3 +4,4 @@ pandas
 langchain
 langchain-core
 langchain-ollama
+langchain-groq
